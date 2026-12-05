@@ -12,7 +12,7 @@
       <div class="mt-8 flex flex-wrap justify-center gap-4">
         <!-- ponytail: mailto/link saja, no backend (sesuai Out of Scope PRD) -->
         <a
-          href="mailto:dhaniwahyu15w@gmail.com"
+          href="mailto:careerwahyuramadhani@gmail.com"
           class="px-6 py-3 rounded-lg bg-brand text-white font-medium hover:bg-brand-dark transition"
           >Email</a
         >
