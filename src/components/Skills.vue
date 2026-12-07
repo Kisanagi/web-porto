@@ -1,6 +1,15 @@
 <script setup>
 // ponytail: hardcode sesuai PRD — skill jarang berubah, tak perlu CMS.
-const skills = ['Vue 3', 'React', 'JavaScript', 'Git', 'Python', 'Machine Learning', 'Deep Learning', 'LLM']
+const skills = [
+  'Vue 3', 'React', 'JavaScript', 'Git', 'Python', 'Machine Learning', 'Deep Learning', 'LLM',
+  'Collaboration', 'API Integration', 'API Testing', 'Troubleshooting', 'Chatbot Development',
+  'Problem Solving', 'Vector Database', 'Prioritization', 'Web Developer', 'Fast Learner', 'Software Developer',
+  'Knowledge Base Integration', 'Programmer', 'Embeddings', 'Continuous Learning', 'Software Tester',
+  'Web Development', 'LLM Application Development', 'Quality Assurance', 'Analytical Thinking', 'NoSQL',
+  'User Acceptance Testing (UAT)', 'SQL', 'LLM Integration', 'Software Development',
+  'Retrieval Augmented Generation (RAG)', 'AI Agents', 'Planning', 'REST API', 'Task Management', 'GitHub',
+  'Manual Testing', 'Artificial Intelligence', 'PostgreSQL', 'Automation Testing', 'Tool Calling'
+]
 </script>
 
 <template>
