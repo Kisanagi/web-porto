@@ -10,7 +10,7 @@
       </h1>
       <p class="mt-6 max-w-xl text-muted text-lg">
         Eksplorasi di bidang Web, AI, dan Quality Assurance. Terbuka untuk peluang
-        kolaborasi dan kerja—lihat proyek serta sertifikat di bawah.
+        kolaborasi dan kerja, lihat proyek serta sertifikat di bawah.
       </p>
       <div class="mt-8 flex flex-wrap gap-4">
         <a
