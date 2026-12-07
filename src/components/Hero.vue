@@ -6,11 +6,11 @@
       <p class="text-brand font-medium mb-4">Halo, saya Wahyu 👋</p>
       <h1 class="text-4xl sm:text-6xl font-bold tracking-tight leading-tight">
         Tech Enthusiast<br />
-        <span class="text-muted">Exploring Web, AI, and Quality Assurance.</span>
+        <span class="text-muted">Focused on Software Development and Problem Solving</span>
       </h1>
       <p class="mt-6 max-w-xl text-muted text-lg">
-        Eksplorasi teknologi dari Web hingga Machine Learning &amp; AI. Terbuka
-        untuk peluang kerja, lihat proyek dan sertifikat di bawah.
+        Eksplorasi di bidang Web, AI, dan Quality Assurance. Terbuka untuk peluang
+        kolaborasi dan kerja—lihat proyek serta sertifikat di bawah.
       </p>
       <div class="mt-8 flex flex-wrap gap-4">
         <a
