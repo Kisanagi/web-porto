@@ -6,7 +6,7 @@
       <p class="text-brand font-medium mb-4">Halo, saya Wahyu 👋</p>
       <h1 class="text-4xl sm:text-6xl font-bold tracking-tight leading-tight">
         Tech Enthusiast<br />
-        <span class="text-muted">yang Suka Membangun Hal-hal dengan Kode.</span>
+        <span class="text-muted">Exploring Web, AI, and Quality Assurance.</span>
       </h1>
       <p class="mt-6 max-w-xl text-muted text-lg">
         Eksplorasi teknologi dari Web hingga Machine Learning &amp; AI. Terbuka
